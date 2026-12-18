@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="image/logo.png" alt="Walkie-Talkie logo" width="700">
+  <img src="image/logo.png" alt="Walkie-Talkie logo" width="900">
 </p>
 
 # Walkie-Talkie (Half-Duplex UDP VoIP)
