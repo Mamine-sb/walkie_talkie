@@ -1,12 +1,12 @@
+<p align="center">
+  <img src="image/logo.png" alt="Walkie-Talkie logo" width="400">
+</p>
+
 # Walkie-Talkie (Half-Duplex UDP VoIP)
 
 A lightweight, cross-platform **Half-Duplex (Walkie-Talkie)** voice communication tool written in **Python**. It is launched from the **Terminal** on **Linux Mint** or **PowerShell** on **Windows** and opens a compact control window for switching between **LISTEN** and **TALK** modes.
 
 > **Status:** Tested and working on Linux Mint, designed for smooth portability to Windows and lightweight hardware.
-
-## Screenshot
-
-![Walkie-Talkie control window](images/screenshot.png)
 
 ## Overview
 
@@ -95,3 +95,9 @@ python main.py --ip <PEER_IP> --port 5005
 ```
 
 > Replace `<PEER_IP>` with the IP address of the other computer (e.g. `192.168.1.50`). Use `127.0.0.1` to test on a single machine.
+
+## Interface
+
+<p align="center">
+  <img src="image/interface.png" alt="Walkie-Talkie control window" width="600">
+</p>
