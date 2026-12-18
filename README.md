@@ -4,9 +4,9 @@
 
 # Walkie-Talkie (Half-Duplex UDP VoIP)
 
-A lightweight, cross-platform **Half-Duplex (Walkie-Talkie)** voice communication tool written in **Python**. It is launched from the **Terminal** on **Linux Mint** or **PowerShell** on **Windows** and opens a compact control window for switching between **LISTEN** and **TALK** modes.
+A lightweight, cross-platform **Half-Duplex (Walkie-Talkie)** voice communication tool written in **Python**. It is launched from the **Terminal** on **Linux** or **PowerShell** on **Windows** and opens a compact control window for switching between **LISTEN** and **TALK** modes.
 
-> **Status:** Tested and working on Linux Mint, designed for smooth portability to Windows and lightweight hardware.
+> **Status:** Tested and working on Linux, designed for smooth portability to Windows and lightweight hardware.
 
 ## Overview
 
@@ -31,7 +31,7 @@ A lightweight, cross-platform **Half-Duplex (Walkie-Talkie)** voice communicatio
 
 ## Setup and Usage
 
-### 1. Linux Mint (Terminal)
+### 1. Linux (Terminal)
 
 ```bash
 sudo apt update
@@ -75,7 +75,7 @@ Allow Python (or UDP port `5005`) through the firewall on both computers, otherw
 
 Download the project with **Code → Download ZIP** (or `git clone`), open a terminal in the project folder, then run:
 
-**Linux Mint**
+**Linux**
 
 ```bash
 sudo apt update && sudo apt install -y python3-venv python3-pip python3-tk portaudio19-dev
