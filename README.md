@@ -109,5 +109,5 @@ pip install "numpy<2"
 ## Interface
 
 <p align="center">
-  <img src="image/interface.png" alt="Walkie-Talkie control window" width="600">
+  <img src="image/interface.png" alt="Walkie-Talkie control window" width="900">
 </p>
