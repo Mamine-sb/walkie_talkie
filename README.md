@@ -95,6 +95,16 @@ python main.py --ip <PEER_IP> --port 5005
 ```
 
 > Replace `<PEER_IP>` with the IP address of the other computer (e.g. `192.168.1.50`). Use `127.0.0.1` to test on a single machine.
+...
+
+
+## Troubleshooting
+
+**`RuntimeError: NumPy was built with baseline optimizations (X86_V2)`**
+Your CPU (or virtual machine) is too old for the latest NumPy. Install an older version:
+```bash
+pip install "numpy<2"
+```
 
 ## Interface
 
